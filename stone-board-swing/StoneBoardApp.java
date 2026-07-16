@@ -7,13 +7,13 @@ import java.awt.FlowLayout;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
 
-public class ReversiBoardApp extends JFrame implements ActionListener {
+public class StoneBoardApp extends JFrame implements ActionListener {
     private BoardPanel boardPanel;
     private JLabel statusLabel;
     private JButton resetButton;
 
-    public ReversiBoardApp() {
-        setTitle("Reversi Board Swing");
+    public StoneBoardApp() {
+        setTitle("Stone Board Swing");
         setSize(600, 650);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLayout(new BorderLayout());
@@ -48,7 +48,7 @@ public class ReversiBoardApp extends JFrame implements ActionListener {
     }
 
     public static void main(String[] args) {
-        new ReversiBoardApp();
+        new StoneBoardApp();
     }
 
 }

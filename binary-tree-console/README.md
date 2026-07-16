@@ -1,63 +1,46 @@
 # Binary Tree Console
 
-Javaで二分探索木の基本操作を実装したコンソールプログラムです。
+二分探索木の基本操作を行うコンソールアプリです。
 
-数値を追加し、木の中から数値を検索できます。また、Inorder、Preorder、Postorderの3種類の方法で木の内容を表示できます。
+数値の追加、検索、Inorder、Preorder、Postorderでの表示ができます。
 
-## 機能
+## 主な機能
 
 * 数値の追加
 * 数値の検索
 * Inorderでの表示
 * Preorderでの表示
 * Postorderでの表示
+* メニューによる操作選択
 
 ## 使用技術
 
 * Java
+* Console Application
 * Class
-* Recursion
 * Binary Search Tree
-* Console Input
+* Recursion
 * Scanner
-
-## ファイル構成
-
-* Main.java
-* TreeNode.java
-* BinarySearchTree.java
-
-## 実行方法
-
-以下のコマンドでコンパイルします。
-
-javac -encoding UTF-8 TreeNode.java BinarySearchTree.java Main.java
-
-以下のコマンドで実行します。
-
-java Main
 
 ## 使い方
 
-プログラムを起動すると、メニューが表示されます。
+1. プログラムを起動する
+2. メニューから操作を選択する
+3. 数値を追加する
+4. 数値を検索する
+5. 表示方法を選択して木の内容を確認する
+6. 終了メニューを選択して終了する
 
-1. 数値を追加
-2. 数値を検索
-3. Inorderで表示
-4. Preorderで表示
-5. Postorderで表示
-6. 終了
+## 実行方法
 
-番号を入力して、実行したい処理を選択します。
+`javac -encoding UTF-8 TreeNode.java BinarySearchTree.java Main.java`
 
-## プログラムの概要
+`java Main`
 
-`TreeNode.java` では、木の1つのノードを表しています。
+## 実装内容
 
-`BinarySearchTree.java` では、数値の追加、検索、3種類の表示処理を実装しています。
+このアプリでは、TreeNodeクラスで木のノードを表しています。
 
-`Main.java` では、メニュー表示とユーザー入力の処理を行っています。
+BinarySearchTreeクラスでは、数値の追加、検索、3種類の表示処理を実装しています。
 
-二分探索木では、小さい値を左側、大きい値を右側に配置します。
-
-Inorderで表示すると、数値が小さい順に出力されます。
+二分探索木では、小さい値を左側、大きい値を右側に配置します。Inorderで表示すると、数値が小さい順に出力されます。

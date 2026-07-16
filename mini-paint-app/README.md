@@ -1,15 +1,17 @@
 # Mini Paint App
 
-Java Swingを使用して作成した簡単な描画アプリです。
+マウス操作で図形を描画できるSwingアプリです。
 
-ボタンで図形の種類を選択し、マウス操作で線、四角形、楕円を描画できます。
+ボタンで図形の種類を選択し、線、四角形、楕円を描画できます。
 
-## 機能
+## 主な機能
 
 * 線の描画
 * 四角形の描画
 * 楕円の描画
 * 描画内容のクリア
+* マウス操作による描画
+* 描画内容の再表示
 
 ## 使用技術
 
@@ -22,32 +24,25 @@ Java Swingを使用して作成した簡単な描画アプリです。
 * MouseListener
 * ArrayList
 
-## ファイル構成
+## 使い方
 
-* MiniPaintApp.java
-* DrawingPanel.java
+1. アプリを起動する
+2. Line、Rectangle、Ovalの中から図形を選択する
+3. 描画エリアでマウスを押す
+4. マウスを離して図形を描画する
+5. Clearボタンで描画内容を消去する
 
 ## 実行方法
 
-以下のコマンドでコンパイルします。
+`javac -encoding UTF-8 MiniPaintApp.java DrawingPanel.java`
 
-javac -encoding UTF-8 MiniPaintApp.java DrawingPanel.java
+`java MiniPaintApp`
 
-以下のコマンドで実行します。
+## 実装内容
 
-java MiniPaintApp
+このアプリでは、JFrameにボタンと描画エリアを配置しています。
 
-## 使い方
+DrawingPanelでは、マウスで指定した開始位置と終了位置を使って図形を描画します。
 
-1. `Line`、`Rectangle`、`Oval` の中から描画したい図形を選択します。
-2. 白い描画エリアでマウスを押します。
-3. マウスを離すと、選択した図形が描画されます。
-4. `Clear` ボタンを押すと、描画内容を消去できます。
+描画した図形の情報はArrayListに保存し、paintComponentで画面に再描画しています。
 
-## プログラムの概要
-
-`MiniPaintApp.java` では、ウィンドウ、ボタン、描画エリアを作成しています。
-
-`DrawingPanel.java` では、マウスで指定した開始位置と終了位置を使って図形を描画しています。
-
-描画した図形の情報は `ArrayList` に保存し、`paintComponent()` メソッドで画面に再描画しています。
